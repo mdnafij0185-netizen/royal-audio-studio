@@ -1,0 +1,27 @@
+name: Build Windows app
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - name: Configure
+        shell: bash
+        run: |
+          if [ -f app/Main.cpp ]; then src=.; else src=Royal_Audio_Studio_v0.1.0; fi
+          cmake -S "$src" -B build -A x64
+      - name: Build
+        run: cmake --build build --config Release --parallel
+      - name: Test
+        run: ctest --test-dir build -C Release --output-on-failure
+      - name: Upload app
+        uses: actions/upload-artifact@v7
+        with:
+          name: RoyalAudioStudio-windows
+          path: build/RoyalAudioStudio_artefacts/Release/*.exe
+          if-no-files-found: error

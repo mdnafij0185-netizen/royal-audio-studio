@@ -1,0 +1,20 @@
+# Known issues
+- 0.2.0-0.9.0 unverified on Windows; playback and recording never ran on a real device.
+- The Shine MP3 encoder (plain C) was never compiled with MSVC. If the Windows build fails in third_party/shine, fix there.
+- Audio is held in memory (limit 90 minutes per file). Several long music tracks use a lot of RAM.
+- Mix preview renders the whole mix first (a few seconds on long projects); it is cached until something changes.
+- Ducking has no look-ahead: music starts to dip at the moment the voice starts.
+- If the mix would clip it is lowered as a whole to just below full scale; no limiter.
+- The waveform shows the voice only; music is shown as rows in the Mixer panel. Playhead stops at the voice length.
+- Music files are referenced by path, not copied. Moving a project without its music reports missing music and skips it.
+- Autosave/recovery stores the voice only, not the music list.
+- No M4A/AAC import, no live input monitoring.
+- Autosave "kept-*.wav" files are never removed automatically.
+- Shortcut editor category names and some device dialog text are English only.
+- Unsigned app: Windows may warn. LICENSE file still has to be added.
+- The repository still contains an old duplicate folder Royal_Audio_Studio_v0.1.0 (delete it on GitHub).
+- 0.4.0: user voice presets (save your own) not done; theme change recolours most widgets but a restart gives the cleanest result; selection bar crowded below ~1300 px width; no image/mockup-matching done yet.
+- 0.5.0: matching is statistical (average tone, loudness, dynamics) and tested only on synthetic signals; needs real-voice listening tests. Reference with music/noise gives wrong tone, so pick a voice-only part. No de-esser/limiter yet.
+- 0.6.0: loudness uses an approximate K-weighting filter (close to, not certified as, EBU R128); de-esser threshold is automatic; effects tested on synthetic signals only. LICENSE file still missing.
+- 0.7.0: LICENSE file still missing (no internet access to fetch the AGPL text; add it from gnu.org or GitHub "Add file > Create new file > LICENSE" template). Pause remover cuts on 10 ms frames; breath sounds below the threshold count as silence.
+- 0.8.0: installer step never ran (no Windows here); it is continue-on-error so a failure there does not break the build. Unsigned installer shows the Windows SmartScreen warning. Reverb is a simple built-in room (juce::Reverb).

@@ -8,3 +8,8 @@
 | Unbuilt controls greyed out | Nothing pretends to work |
 | Recording and music moved earlier | Early mic test; user priority |
 | No VST2, no paid or cloud AI | Licensing and zero budget |
+| Edit in memory, 90-minute limit | Simple and reliable for 10-30 min voiceover; revisit for multitrack |
+| Phases 2, 3, 6 and part of 5 in one step | User asked for a usable editor now |
+| Voice + music tracks instead of a free multitrack timeline | Covers voiceover with background music and ducking with far less risk; a timeline can follow |
+| Shine for MP3 | Small, free, LGPL, plain C; LAME is larger and has licensing/patent history concerns |
+| Music referenced by path | Saves disk space (user's request); missing files are reported |

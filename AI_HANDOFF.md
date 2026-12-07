@@ -15,5 +15,7 @@ Never delete user files without permission. Update these documents and make a ZI
 and before running out of session limit.
 
 ## State
-Phase 1 written; Linux build and tests pass; Windows unverified; waiting for the user to upload and test.
-Layout and dependencies: TECHNICAL_ARCHITECTURE.md.
+0.9.0 (gate, tone graph, installer, reverb, pause remover, user presets, de-esser, limiter, loudness, reference voice matching, themes, precise cutting, voice presets on top of voice editor + recorder + music tracks with ducking + MP3 export) written; Linux build and tests pass; Windows unverified.
+The user uploads ZIP contents to the repository by hand (GitHub account not linked to Claude). The public repo can be cloned
+read-only to see what was uploaded. The user once uploaded into a subfolder by mistake: check that files are in the repo ROOT.
+The workflow file build.yml handles both layouts. Layout and dependencies: TECHNICAL_ARCHITECTURE.md.

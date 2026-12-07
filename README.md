@@ -1,8 +1,10 @@
 # Royal Audio Studio
 
-Windows 11 desktop audio workstation (C++17, JUCE 8). Version 0.1.0, Phase 1: application foundation.
+Windows 11 desktop audio workstation (C++17, JUCE 8). Version 0.9.0 (gate, tone graph, installer, reverb, pause remover, user presets, de-esser, limiter, loudness, reference voice matching, themes, sample-precise cutting, presets): voice editor and recorder with background music.
 
-**This version cannot play, edit or record audio yet.** Greyed-out controls belong to later phases.
+Import or record a voice, edit the waveform, apply volume/EQ/compressor/noise reduction, add background music
+(volume, start time, loop, mute, automatic lowering while the voice speaks), save a project, export WAV, FLAC or MP3.
+The voice is one track; music tracks sit under it. There is no free-form multitrack timeline yet.
 
 ## Get the Windows app
 1. Open the **Actions** tab on GitHub and pick the newest "Build Windows app" run.
